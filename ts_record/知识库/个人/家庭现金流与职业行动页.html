@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>家庭现金流与职业行动计划</title>
+<style>
+:root{color-scheme:light dark;--bg:#f6f7f8;--surface:#fff;--text:#20252b;--muted:#606b78;--line:#dbe0e5;--accent:#15645a;--soft:#e8f3ef;--warn:#865a20}
+@media(prefers-color-scheme:dark){:root{--bg:#16191d;--surface:#20252b;--text:#eef1f4;--muted:#afb8c4;--line:#3c4652;--accent:#8ed2bd;--soft:#243b35;--warn:#e6be80}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.7 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1060px;margin:auto;padding:32px 22px 64px}h1{font-size:24px;line-height:1.4;margin:4px 0 12px}h2{font-size:20px;margin:0 0 14px}h3{font-size:16px;margin:0 0 8px}p{margin:8px 0}a{color:var(--accent)}.meta,.muted,small{color:var(--muted)}.lead{padding:18px 20px;background:var(--soft);margin:20px 0 24px}.lead strong{color:var(--accent)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.stat{padding:10px 0}.stat b{display:block;font-size:22px}.stat small{display:block}.section{padding:26px 0;border-top:1px solid var(--line)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.panel{background:var(--surface);padding:20px;border:1px solid var(--line);border-radius:10px}.field{display:grid;grid-template-columns:1fr 130px;gap:12px;align-items:center;margin:12px 0}.field input{width:100%;font:inherit;padding:7px;border:1px solid var(--line);border-radius:5px;background:var(--bg);color:var(--text)}input[type=range]{accent-color:var(--accent);width:100%}.result{font-size:22px;color:var(--accent);font-weight:650}.barrow{display:grid;grid-template-columns:105px 1fr 70px;align-items:center;gap:12px;margin:12px 0}.track{height:10px;background:var(--line);border-radius:3px}.fill{height:100%;background:var(--accent);border-radius:3px}.steps{counter-reset:steps;margin:0;padding:0;list-style:none}.steps li{padding:12px 0 12px 35px;position:relative;border-bottom:1px solid var(--line)}.steps li:before{counter-increment:steps;content:counter(steps);position:absolute;left:0;color:var(--accent);font-weight:700}.check{display:flex;align-items:flex-start;gap:10px;margin:12px 0}.check input{margin-top:7px;accent-color:var(--accent)}.check:has(input:checked) span{color:var(--muted);text-decoration:line-through}.week{display:grid;grid-template-columns:90px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}.week strong{color:var(--accent)}.sources{font-size:13px}.sources li{margin:8px 0}.notice{border-left:3px solid var(--accent);padding:0 0 0 14px}.warning{color:var(--warn)}button{padding:8px 14px;border:1px solid var(--line);border-radius:5px;background:var(--surface);color:var(--text);cursor:pointer;font:inherit}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}nav{display:flex;gap:16px;flex-wrap:wrap;margin:18px 0}.foot{margin-top:20px;font-size:13px;color:var(--muted)}@media(max-width:720px){.stats{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.week{grid-template-columns:1fr;gap:4px}.field{grid-template-columns:1fr 110px}.barrow{grid-template-columns:95px 1fr 65px}main{padding:22px 16px 44px}}@media print{input,button,nav{display:none}body{background:white;color:black}.panel{break-inside:avoid}.section{break-inside:auto}.check input{display:inline}a{color:inherit}}
+</style>
+</head>
+<body><main>
+<div class="meta">个人规划草稿 · 2026-10-30 · 金额均为人民币</div>
+<h1>先稳住家庭现金流，再积累长期资产</h1>
+<p class="muted">根据本人逐项提供的信息整理。房产价值、真实年度支出、夫妻共同调配资金及具体岗位能力仍待核实。</p>
+<div class="lead"><strong>未来三个月的优先顺序：</strong>确认共同应急安排 → 核对真实收支与保障 → 每天一小时提升求职能力 → 调研空置房用途 → 再决定长期投资额度。</div>
+<p class="muted">长期更新请从同目录的《个人规划索引》开始；本页为 2026-10-30 分析快照，输入和勾选不会自动保存到笔记。</p>
+<nav aria-label="分析内容"><a href="#cash">现金流与情景计算</a><a href="#actions">五条建议怎么落地</a><a href="#career">四周职业计划</a><a href="#next">本周清单</a></nav>
+<div class="stats">
+<div class="stat"><small>家庭月收入</small><b>19,000 元</b><small>本人 14,000 + 配偶 5,000</small></div>
+<div class="stat"><small>已列月支出</small><b>12,000 元</b><small>年度偶发支出未完整核对</small></div>
+<div class="stat"><small>账面月结余</small><b>7,000 元</b><small>尚不是实际储蓄记录</small></div>
+<div class="stat"><small>夫妻资金合计</small><b>200,000 元</b><small>各约 10 万，分开保管</small></div>
+</div>
+<section id="cash" class="section">
+<h2>家庭能承受多大的收入变化？</h2>
+<div class="grid"><div>
+<h3>已披露的月支出</h3>
+<div class="barrow"><span>房贷</span><div class="track"><div class="fill" style="width:100%"></div></div><span>3,500 元</span></div>
+<div class="barrow"><span>深圳房租</span><div class="track"><div class="fill" style="width:71.43%"></div></div><span>2,500 元</span></div>
+<div class="barrow"><span>人情往来</span><div class="track"><div class="fill" style="width:28.57%"></div></div><span>1,000 元</span></div>
+<div class="barrow"><span>给婆婆带娃费用</span><div class="track"><div class="fill" style="width:71.43%"></div></div><span>2,500 元</span></div>
+<div class="barrow"><span>日常生活</span><div class="track"><div class="fill" style="width:71.43%"></div></div><span>2,500 元</span></div>
+<small>横向条长表示金额，单位：元/月；最长条为 3,500 元。来源：本人提供的当前月度估算。</small>
+<p>年化账面结余：7,000 × 12 = <strong>84,000 元</strong>。这是未纳入全部年度支出的简单推算，不是已实现储蓄。</p>
+<p>房贷本金余额约 366,000 元，当前年利率 3.2%，等额本金，计划还至 2039 年 10 月。月供 3,500 元按本人近似数使用，未重算银行计划。</p>
+</div><div class="panel">
+<h3>调整假设，看应急资金能撑多久</h3>
+<div class="field"><label for="mine">本人月收入（元）</label><input id="mine" type="number" min="0" step="500" value="0"></div>
+<div class="field"><label for="partner">配偶月收入（元）</label><input id="partner" type="number" min="0" step="500" value="5000"></div>
+<div class="field"><label for="spend">每月支出（元）</label><input id="spend" type="number" min="1" step="500" value="12000"></div>
+<div class="field"><label for="extra">额外年支出假设（元）</label><input id="extra" type="number" min="0" step="1000" value="0"></div>
+<small>额外年支出默认按 0 计算，仅表示尚未纳入，不能理解为实际没有。可填入医疗、保费、旅行、房屋物业等未重复计算的年度金额。</small>
+<div class="field"><label for="myfund">本人可用资金（元）</label><input id="myfund" type="number" min="0" step="5000" value="100000"></div>
+<label for="shared">配偶愿意共同动用的存款：<strong id="sharedValue">0 元</strong></label><input id="shared" type="range" min="0" max="100000" step="5000" value="0">
+<small>默认不假设配偶的 10 万元全部可用。家庭是否共同承担应急支出，需要双方商量。</small>
+<p id="gapLabel">每月需动用存款</p><div class="result" id="gap" aria-live="polite"></div>
+<p id="duration" aria-live="polite"></p>
+<p id="reserve" class="muted"></p>
+<button type="button" id="reset">恢复“本人失业、仅本人资金”情景</button>
+</div></div>
+<div class="notice" style="margin-top:20px">
+<p><strong>固定假设下的对照：</strong>若本人收入暂停、配偶仍每月收入 5,000 元，家庭每月缺口约 7,000 元；本人 10 万元约覆盖 14.3 个月，夫妻 20 万元共同使用约覆盖 28.6 个月。若两人收入都暂停，分别约覆盖 8.3 和 16.7 个月。</p>
+<p class="muted">以上均假设所有列示资金可用、支出不变、没有新增支出；未计利息、失业待遇、赔偿、通胀或基金波动，不代表承诺的安全期。现金管理产品的赎回规则也需核实。</p>
+</div>
+</section>
+<section id="actions" class="section">
+<h2>把视频的五条建议转为你的行动</h2>
+<ol class="steps">
+<li><h3>认真工作，保留选择权</h3><p>在目前岗位继续交付，同时整理可向下一位雇主证明的能力。当前建议先在职准备求职，以真实招聘反馈评估机会。公司持续经营、按时发薪、项目收入来源、团队变动和岗位职责比“稳定”标签更值得核实。</p></li>
+<li><h3>为长期投资划出边界</h3><p>我建议先把约 9～12 个月已列生活支出作为家庭应急预算讨论起点，即 10.8～14.4 万元。这是针对主要收入已降薪、有幼儿家庭的规划建议，不是固定标准。先确认资金共同使用规则、年度支出和保障缺口，再判断是否存在可长期投资的余钱。</p><p>现阶段建议保留应急资金的流动性，暂缓动用它进行大额提前还贷或承担较大的投资波动。你的存款以类似余额宝的产品为主，需确认具体产品性质、赎回额度和到账时间，不能直接把基金当作保本存款。</p></li>
+<li><h3>把账面结余变成真实记录</h3><p>先导出最近 3 个月收支流水，分清夫妻间转账和真实消费；再补查过去 12 个月的大额支出。若人情、育儿或医疗已包含在其他类别，避免重复计算。核实实际每月是否真能新增 7,000 元。</p><p>带娃费用既与家庭照料相关，也支撑你们工作。调整预算前，先和家人商量具体服务、时间与替代成本。</p></li>
+<li><h3>给惠州房子做一张决策表</h3><p>当前空置、短期不入住、没有租金收入，仍需每月付约 3,500 元房贷。月供全年约 4.2 万元是现金流流出，其中有本金偿还，不能全部当作亏损。</p><p>本月收集：同小区可实现的出租租金及空置期；物业、维修和出租前投入；近期实际成交参考价；出售时的税费、中介费及清偿贷款后的净回款。先比较维持空置、出租和出售三种情景，现有资料不足以决定卖或不卖。</p></li>
+<li><h3>用可验收的小成果开始行动</h3><p>每天一小时，四周完成一份能讲清个人贡献的简历、一个可演示的小功能、一份有复现步骤和数据的优化记录，以及一轮真实岗位沟通。完成度比学了多少教程更有参考价值。</p></li>
+</ol>
+</section>
+<section class="section">
+<h2>基本保障：先查清缺口，再决定预算</h2>
+<p>一家三口都有基本医保，目前没有商业保险。先核对医保类别与参保状态，再评估大额医疗自付、意外，以及主要收入者发生身故或长期失能后的家庭支出。比较相关保障时关注健康告知、免责、等待期、续保和保费持续负担，不预设需要购买的产品或金额。</p>
+<p>如果以后发生符合条件的失业，先向深圳社保渠道核实失业保险金申领资格及医保衔接。官方说明，在深圳领取失业保险金期间，职工基本医保一档（含生育保险）由失业保险基金代缴。它以符合领取条件为前提，不能假设所有离职情形都适用；本页现金流也未计入这些待遇。</p>
+</section>
+<section id="career" class="section">
+<h2>四周职业计划：每天最多一小时</h2>
+<p>你的偏好：稳定性优先，希望保留游戏方向，也接受其他开发方向。八年经验的实际竞争力，需要通过项目复盘和面试反馈验证；目前不能只凭“技术一般”的自评下结论。</p>
+<p><strong>每天建议：</strong>10 分钟回顾问题 → 40 分钟编码、测量或准备面试 → 10 分钟记录结果。每周约 7 小时；有家庭突发安排时保留补做空间。</p>
+<div class="week"><strong>第 1 周<br>经验盘点</strong><div>选一个熟悉的旧项目，写清 3 个自己负责的功能：需求、实现、遇到的问题、本人贡献。整理简历第一版，浏览约 10 个实际岗位，记录常见技术要求和你能证明的部分。技术学习匹配你当前项目的引擎版本。</div></div>
+<div class="week"><strong>第 2 周<br>验证一项能力</strong><div>选资源加载与释放、界面生命周期、异步错误处理、首屏加载或内存中的一个问题。做一个可重复测试的小场景，记录测试设备、引擎版本、操作步骤及前后数据；没有改善也如实记录原因。只选一个主题。</div></div>
+<div class="week"><strong>第 3 周<br>AI 辅助交付</strong><div>用 AI 协助生成测试用例、排查日志或制作一个配置校验小工具。保留自己核对逻辑、发现错误和验证结果的记录。产出一个能运行、能解释的小成果，不把未经核验的生成代码作为完成标准。</div></div>
+<div class="week"><strong>第 4 周<br>拿到外部反馈</strong><div>准备两次模拟面试，选择 3～5 个匹配岗位试投或沟通。优先游戏及相邻小游戏/H5 岗位，也抽样了解其他 TypeScript 前端岗位。记录缺口，再决定下一月补哪一项；本月不预设需要全面转行或获得某个薪资。</div></div>
+<p class="muted">Cocos 官方文档将资源管理、内存诊断、纹理和字体等列为实际优化方向。具体能力选择还需结合你的项目和引擎版本；这里没有推断某类岗位一定更稳定。</p>
+</section>
+<section id="next" class="section">
+<h2>本周可完成的五件事</h2>
+<label class="check"><input type="checkbox"><span>和配偶约一次 30 分钟沟通：失业时双方各能提供多少资金、生活开销怎么分担。</span></label>
+<label class="check"><input type="checkbox"><span>整理最近 3 个月真实支出，列出尚未包含的年度项目。</span></label>
+<label class="check"><input type="checkbox"><span>核对银行还款计划与一家三口医保状态，保存查询入口。</span></label>
+<label class="check"><input type="checkbox"><span>找出一个熟悉的 Cocos 项目，完成第一份“我解决过什么问题”的项目复盘。</span></label>
+<label class="check"><input type="checkbox"><span>获取惠州房子的租金、出租投入和实际成交参考信息，先不作交易决定。</span></label>
+<p class="foot">核对后需要更新的事实：未列年度支出、共同可用资金、房屋估值与租金、岗位技能和具体求职反馈。复选仅用于本次打开页面，不写回家庭资料或代码仓库。</p>
+</section>
+<section class="section sources">
+<h2>资料来源与计算口径</h2>
+<ul>
+<li>家庭与职业数据：本人在本聊天逐项提供，截至 2026-10-30。金额为近似数，房产价值未知，因此不计算家庭净资产。</li>
+<li>视频五条建议：依据先前获得的公开文字整理归纳，未直接核对 YouTube 字幕。<a href="https://www.youtube.com/watch?v=GCMlpMNK9c0" target="_blank" rel="noreferrer">原视频</a>。</li>
+<li><a href="https://hrss.sz.gov.cn/szsi/gzfw/ywzsk/rmwd/content/post_12809806.html" target="_blank" rel="noreferrer">深圳社保局：领取失业保险金期间医保代缴说明</a>；<a href="https://hrss.sz.gov.cn/szsi/sbjxxgk/gzdt/content/post_11307026.html" target="_blank" rel="noreferrer">失业保险金申领条件</a>。个人资格与办理结果以经办机构核实为准。</li>
+<li><a href="https://www.csrc.gov.cn/beijing/c105536/c1257412/content.shtml" target="_blank" rel="noreferrer">北京证监局：货币市场基金基本知识</a>；<a href="https://investor.amac.org.cn/investread/tzbdjczs/202006/t20200603_9656.html" target="_blank" rel="noreferrer">中国证券投资基金业协会：基金与银行储蓄存款的差异</a>。</li>
+<li><a href="https://docs.cocos.com/creator/3.8/manual/zh/editor/publish/ios/optimize.html" target="_blank" rel="noreferrer">Cocos Creator 3.8 官方内存与性能优化指南</a>，用于说明训练主题，不代表你的项目版本。</li>
+</ul>
+<p>收支与缓冲期是简单情景计算；9～12 个月应急预算、暂缓大额动用应急金及四周学习安排为基于已知情况的初步建议，并非视频逐字结论、收益预测或对就业结果的保证。</p>
+</section>
+</main>
+<script>
+const ids=['mine','partner','spend','extra','myfund','shared'];
+const el=id=>document.getElementById(id);
+const value=id=>Math.max(0,Number(el(id).value)||0);
+const money=n=>n.toLocaleString('zh-CN',{maximumFractionDigits:0})+' 元';
+function update(){
+ const expense=value('spend')+value('extra')/12;
+ const balance=value('mine')+value('partner')-expense;
+ const funds=value('myfund')+value('shared');
+ el('sharedValue').textContent=money(value('shared'));
+ el('gapLabel').textContent=balance<0?'预计每月需动用存款':'预计每月结余';
+ el('gap').textContent=money(Math.abs(balance));
+ el('duration').textContent=balance<0?'可用资金 '+money(funds)+'，按该固定缺口约覆盖 '+(funds/(-balance)).toFixed(1)+' 个月。':'该情景下收入可以覆盖所设支出，不计算资金耗尽时间；仍需评估突发支出与收入变化。';
+ el('reserve').textContent='以当前所设支出估算，9～12 个月应急预算约 '+money(expense*9)+'～'+money(expense*12)+'。仅供家庭协商。';
+}
+ids.forEach(id=>el(id).addEventListener('input',update));
+el('reset').addEventListener('click',()=>{const defaults={mine:0,partner:5000,spend:12000,extra:0,myfund:100000,shared:0};ids.forEach(id=>el(id).value=defaults[id]);update();});
+update();
+</script>
+</body></html>

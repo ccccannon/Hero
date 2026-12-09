@@ -1,0 +1,4 @@
+- 工具目录：E:\trunk\tool\png2prefab\cocos\
+- PSD目录：E:\J2WUI\技术用PSD\
+- Cocos工程目录：E:\trunk\src\client\assets\
+- 新导出的PSD预制，参考老版的预制，相同的部分使用老版的，PSD目录下有新图片的，需要导入到工程对应预制texture文件夹下，预制也使用新图片，尽量复用老版预制
